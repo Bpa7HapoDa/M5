@@ -1,24 +1,17 @@
-Django project 'shop_api' with app 'product'.
+/api/v1/categories/
+/api/v1/categories/<id>/
+/api/v1/products/<id>/
+/api/v1/reviews/
+/api/v1/reviews/<id>/
 
-Endpoints (using DRF router):
-- List categories:    GET /api/v1/categories/
-- Retrieve category:  GET /api/v1/categories/<id>/
-- List products:      GET /api/v1/products/
-- Retrieve product:   GET /api/v1/products/<id>/
-- List reviews:       GET /api/v1/reviews/
-- Retrieve review:    GET /api/v1/reviews/<id>/
+python -m venv venv
+source venv/Scripts/activate 
+pip install -r requirements.txt
 
-To run:
-1. Create virtualenv and install requirements:
-   python -m venv venv
-   source venv/bin/activate   (or venv\Scripts\activate on Windows)
-   pip install -r requirements.txt
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
 
-2. Apply migrations and create superuser:
-   python manage.py migrate
-   python manage.py createsuperuser
+python manage.py runserver
 
-3. Run server:
-   python manage.py runserver
-
-Admin is available at /admin/
+/admin/
